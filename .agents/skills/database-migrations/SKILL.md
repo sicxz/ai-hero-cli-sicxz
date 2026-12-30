@@ -1,4 +1,7 @@
-# Database Migrations
+---
+name: database-migrations
+description: "Database migrations: schema change, generated SQL, seed script, reseed. Use before changing `app/db/schema.ts` (tables, columns, enums), or when `npm run db:seed` fails."
+---
 
 The database is **disposable**. `data.db` is gitignored and holds nothing but seed data, so every schema change is free: migrate, throw the file away, reseed from scratch.
 

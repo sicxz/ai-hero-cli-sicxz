@@ -1,1 +1,0 @@
-Before changing `app/db/schema.ts`, or when `npm run db:seed` fails, read [`docs/database-migrations.md`](docs/database-migrations.md): the database is **disposable**, so a schema change is only done once `scripts/seed.ts` matches it and the database is reseeded.
